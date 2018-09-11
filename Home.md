@@ -4,9 +4,9 @@
 The punty level uses an arduino and small accelerator to check the level of a pipe or punty when blowing glass. The idea is to provide auditory feedback to a gaffer that will tell them when they are tilting the pipe/punty to far. This will hopefully act as a great learning tool for beginners and be a fun toy for more experience glass workers. This wiki should serve as guide for making your own, Enjoy!
 
 ### Table of Contents 
-1. [[Requirements|Requirements]]
-2. [[Arduino setup and code|Code]]
-3. [[3D printing tips|3D Printing]]
-4. [[Piezo booster circuit|Booster Circuit]]
-5. [[Soldering and construction|Soldering and Construction]]
-6. [[Pictures and examples|Pictures and Examples]]
+1. [[Requirements|1. Requirements]]
+2. [[Arduino setup and code|2. Code]]
+3. [[3D printing tips|3. 3D Printing]]
+4. [[Piezo booster circuit|4. Booster Circuit]]
+5. [[Soldering and construction|5. Soldering and Construction]]
+6. [[Pictures and examples|6. Pictures and Examples]]
