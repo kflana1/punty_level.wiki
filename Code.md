@@ -22,7 +22,7 @@ This integer is the half angle range near horizontal where the level won't make 
 
 In order to know the angle the level is at the accelerometer output must be converted. The output from the MMA8451 ranges from -4000 (pointing down) to +4000 (pointing up), so the code converts from this raw value to degrees with
 
-θ(deg) = (val+4000) * (180/8000)
+_θ(deg) = (val+4000) * (180/8000)_
 
 Then this angle is matched to the ```tones``` array, excluding the ```zeroSpace``` area. 
 
