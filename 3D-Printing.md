@@ -3,7 +3,7 @@ The punty level is comprised of a top and bottom half that are connected via a h
 * 40% infill density
 * 3 gradual infill steps
 * 0.3mm wall width
-* 75$^{\circ}$ support overhang angle
+* 75° support overhang angle
 * Raft build plate adhesion
 
 On my small printer, this took about 15hrs to print, but on a bigger/better machine it'll be much faster. After the print, you might need to use an Exacto knife to clean up the edges and remove the support, but there aren't and tight tolerances. Make sure that you pick out a fun color!
