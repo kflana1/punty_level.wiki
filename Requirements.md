@@ -15,7 +15,7 @@ Beyond 3D printing and soldering, you will need the following list of parts.
   * like a [2N3904](https://www.mouser.com/ProductDetail/Micro-Commercial-Components-MCC/2N3904-AP?qs=sGAEpiMZZMshyDBzk1%2fWi9ZEmqgtVJcplR8O%252biehysw%3d) or a [PN2222](https://www.adafruit.com/product/756)
 * Standard Diode
 	* I used a 1N4007, which is overkill. Try a [1N4004](https://www.mouser.com/ProductDetail/Micro-Commercial-Components-MCC/1N4004-TP?qs=sGAEpiMZZMtbRapU8LlZD6eaMw5BOKGk29de1rdnNkQ%3d) instead.
-* (2x) [1k$\Omega$ 1/8W Resistors](https://www.mouser.com/ProductDetail/KOA-Speer/MF1-4DCT26A1001F?qs=sGAEpiMZZMu61qfTUdNhGxE3xHQkZiMCe0TL9ww16FNI3zbwuNrkwg%3d%3d)
+* (2x) [1kΩ 1/8W Resistors](https://www.mouser.com/ProductDetail/KOA-Speer/MF1-4DCT26A1001F?qs=sGAEpiMZZMu61qfTUdNhGxE3xHQkZiMCe0TL9ww16FNI3zbwuNrkwg%3d%3d)
 * (4x) [\#2-56 1/4" Long Machine Screws](https://www.mouser.com/ProductDetail/Keystone-Electronics/9355?qs=sGAEpiMZZMtFmYSM%2fWUJwjMM2jkmYE8Tx%252bQL1CF2e4w%3d)
 * Rubber Band
 * Small, insulated wire 
