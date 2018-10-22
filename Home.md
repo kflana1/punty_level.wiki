@@ -1,4 +1,4 @@
-# punty level  
+# Punty Level  
 #### _a sonic level for glassblowing_
 
 The punty level uses an arduino and small accelerator to check the level of a pipe or punty when blowing glass. The level provides auditory feedback to a gaffer which informs them when they are tilting the pipe/punty over or below level. This tool will hopefully act as a great learning tool for beginners and be a fun toy for more experienced glass workers.
